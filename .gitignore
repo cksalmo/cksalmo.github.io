@@ -1,0 +1,8 @@
+# Allowlist: only publish the site files
+/*
+!/.gitignore
+!/CNAME
+!/index.html
+!/style.css
+!/cksalmon_cv_web.pdf
+!/assets/
